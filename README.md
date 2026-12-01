@@ -1,5 +1,4 @@
-# Bank-Loan-Analysis-PowerBI
-Bank Loan Analysis Dashboard using Power BI
+
 # 🏦 Bank Loan Analysis Dashboard | Power BI
 
 An interactive business intelligence dashboard built using Microsoft Power BI to analyze bank loan applications, lending performance, loan quality, repayment metrics, and portfolio risk.
